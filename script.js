@@ -2,6 +2,8 @@ function buttonFunction1() {
    
     var canvas = document.getElementById("myCanvas");
     var ctx = canvas.getContext("2d");
+    ctx.fillStyle ="#ffffff";
+    ctx.fillRect(0,0,150,150)
     ctx.fillStyle = "#ffae00ff";
     ctx.fillRect(0, 0, 150, 75);
     ctx.fillStyle = "#e5ff00ff";
